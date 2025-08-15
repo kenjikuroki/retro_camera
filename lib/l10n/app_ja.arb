@@ -1,0 +1,31 @@
+{
+  "@@locale": "ja",
+  "tabCapture": "メイン",
+  "tabFilm": "フィルム",
+  "tabAlbum": "アルバム",
+
+  "titleCapture": "カメラ",
+  "titleFilm": "フィルム格納",
+  "titleAlbum": "アルバム",
+
+  "btnShutter": "シャッター",
+  "btnExchangeFilm": "フィルム交換",
+
+  "toastNoShots": "残枚数がありません。フィルム交換してください。",
+  "toastSaved": "フィルムに保存しました。",
+  "toastFilmNew": "新しいフィルムを作成しました。",
+  "toastDevelopStart": "現像を開始しました。",
+  "toastReduced": "広告視聴で短縮しました。（デモ）",
+
+  "emptyFilm": "フィルムがありません。",
+  "emptyAlbum": "表示できる写真がありません。",
+
+  "dlgDevelopTitle": "現像を開始しますか？",
+  "dlgDevelopMsg": "現像完了後に写真が解放されます。",
+  "dlgReduceTitle": "現像を短縮しますか？",
+  "dlgReduceMsg": "3日に短縮します。（デモでは3秒）",
+
+  "cancel": "キャンセル",
+  "start": "開始",
+  "shorten": "短縮"
+}

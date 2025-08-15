@@ -1,0 +1,69 @@
+name: retro_camera
+description: "A retro film camera style app with envelope animation"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  image_picker: ^1.0.7
+  collection: ^1.18.0
+
+  # UI Icons
+  cupertino_icons: ^1.0.8
+
+  # 多言語対応 (Flutter公式l10n)
+  flutter_localizations:
+    sdk: flutter
+
+  # 状態管理（Riverpod）
+  flutter_riverpod: ^2.5.1
+
+  # ローカルDB
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # カメラ機能
+  camera: ^0.10.5+9
+
+  # パス取得
+  path_provider: ^2.1.4
+
+  # 画像処理（フィルタなど）
+  image: ^4.2.2
+
+  # 広告
+  google_mobile_ads: ^5.1.0
+
+  # 権限管理
+  permission_handler: ^11.3.0
+
+  # 通知
+  flutter_local_notifications: ^17.1.2
+  workmanager: ^0.9.0+2
+
+  # UUID生成
+  uuid: ^4.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.9
+
+flutter:
+  uses-material-design: true
+  generate: true
+
+# l10n 設定（flutterの外に置く）
+l10n:
+  arb-dir: lib/l10n
+  template-arb-file: app_en.arb
+  output-localization-file: app_localizations.dart
+  output-class: AppLocalizations

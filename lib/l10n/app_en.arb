@@ -1,0 +1,31 @@
+{
+  "@@locale": "en",
+  "tabCapture": "Capture",
+  "tabFilm": "Film",
+  "tabAlbum": "Album",
+
+  "titleCapture": "Camera",
+  "titleFilm": "Film Storage",
+  "titleAlbum": "Album",
+
+  "btnShutter": "Shutter",
+  "btnExchangeFilm": "Exchange Film",
+
+  "toastNoShots": "No shots remaining. Please exchange the film.",
+  "toastSaved": "Saved to film.",
+  "toastFilmNew": "New film created.",
+  "toastDevelopStart": "Developing started.",
+  "toastReduced": "Shortened by watching ad.",
+
+  "emptyFilm": "No films yet.",
+  "emptyAlbum": "No photos available.",
+
+  "dlgDevelopTitle": "Start Developing?",
+  "dlgDevelopMsg": "Photos will be unlocked when development completes.",
+  "dlgReduceTitle": "Shorten Development?",
+  "dlgReduceMsg": "Shorten to 3 days (demo: 3s).",
+
+  "cancel": "Cancel",
+  "start": "Start",
+  "shorten": "Shorten"
+}
